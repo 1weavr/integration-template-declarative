@@ -11,6 +11,8 @@
         {
           "itemId": "c_128",
           "kind": "capture",
+          "ref": "CAP-128",
+          "url": "https://app.example/dashboard/captures/c_128?workspace=w_stride",
           "title": "Sale badge overlaps the price",
           "note": "On narrow screens the red badge sits on top of the price.",
           "attachments": [
@@ -33,6 +35,9 @@
       "project": {
         "id": "p_store",
         "name": "Storefront"
+      },
+      "source": {
+        "name": "Capture Desk"
       },
       "title": "Sale badge overlaps the price",
       "description": "On narrow screens the red badge sits on top of the price.",

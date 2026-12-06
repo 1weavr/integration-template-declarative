@@ -239,7 +239,7 @@
         "body": {
           "project": "${target.id}",
           "type": "${values.type}",
-          "summary": "${values.title}",
+          "summary": "[${report.items[0].ref}] ${values.title}",
           "body": "${markdown}",
           "assignee": "${values.assignee}",
           "labels": "${values.labels}"
