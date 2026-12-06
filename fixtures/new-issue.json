@@ -48,7 +48,6 @@
         }
       ]
     },
-    "markdown": "On narrow screens the red badge sits on top of the price.\n\n![crop](https://files.example/a/c_128/crop.png)\n\nPage: https://stride.shop/sale",
     "outcome": "issue",
     "change": null,
     "values": {
