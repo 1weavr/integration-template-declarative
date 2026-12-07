@@ -142,6 +142,7 @@
           }
         ]
       },
+      "body": "kit:markdown",
       "file": "createIssue",
       "find": "findByMarker"
     },
@@ -239,8 +240,8 @@
         "body": {
           "project": "${target.id}",
           "type": "${values.type}",
-          "summary": "${values.title}",
-          "body": "${markdown}",
+          "summary": "[${report.items[0].ref}] ${values.title}",
+          "body": "${body}",
           "assignee": "${values.assignee}",
           "labels": "${values.labels}"
         }
